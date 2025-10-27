@@ -20,6 +20,7 @@ print(mashinalar[4]. upper())
 print(mashinalar[-5].title())
 mashinalar.remove("Tesla")
 print(mashinalar)
+del ma
 
 hayvonlar = ["xursandini bananini", "jo'lon", "temurini saturini",]
 hayvonlar.append("ordak")
