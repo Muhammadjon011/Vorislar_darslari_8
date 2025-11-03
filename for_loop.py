@@ -16,6 +16,6 @@
 # for oyin in oyinlar:
 #     print(f"salom mening sevimli oyinim {oyin.upper()}")
 
-sonlar = list(range(1,11))
-for son in sonlar:
-    print(f"{son} ning kubi =  {son**3}")
+# sonlar = list(range(1,11))
+# for son in sonlar:
+#     print(f"{son} ning kubi =  {son**3}")
